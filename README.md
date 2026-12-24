@@ -14,7 +14,7 @@ Today I turn complex public data into clear, usable products.
 
 ## Current work
 
-**Safe Areas** — open-data crime maps
+**Safe Areas Project** — open-data crime maps
 for New York, London, Berlin, and Paris, built on the Local Crime Level Index,
 a methodology I created from official police and municipal datasets.
 
